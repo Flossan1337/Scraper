@@ -252162,5 +252162,19 @@
       "sell_price_sek": 1699.0
     }
   ],
-  "2026-11-29": []
+  "2026-11-29": [],
+  "2026-11-30": [
+    {
+      "key": "I02856-QCOO-006",
+      "site": "Nelly",
+      "brand": "Only",
+      "title": "ONLNELLIE LS O-NECK KNT NOOS",
+      "category": "Kläder>Stickat",
+      "size": "X-Large",
+      "stock_before": 57,
+      "stock_after": 62,
+      "delta": 5,
+      "sell_price_sek": 429.0
+    }
+  ]
 }
