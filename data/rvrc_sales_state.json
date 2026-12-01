@@ -4223,68 +4223,84 @@
       "sld_x_list_eur": 1462478.1,
       "product_colors_total": 2189,
       "product_colors_with_sales": 617
+    },
+    {
+      "date": "2026-12-01",
+      "timestamp": "2026-12-01T01:28:21",
+      "fx_rates": {
+        "SEK": 1.0,
+        "EUR": 11.232,
+        "GBP": 13.4531,
+        "NOK": 1.0484
+      },
+      "slw_x_sell_eur": 10437444.14,
+      "sld_x_sell_eur": 1989957.61,
+      "slw_x_list_eur": 11234803.14,
+      "sld_x_list_eur": 2166002.7,
+      "product_colors_total": 2196,
+      "product_colors_with_sales": 632
     }
   ],
   "reference_products": [
     {
       "base_key": "10761_2001",
       "title": "Hiball Softshell Pants",
-      "sale_last_week": 2657,
-      "date": "2026-11-30"
-    },
-    {
-      "base_key": "10762_2001",
-      "title": "Hiball Softshell Pants",
-      "sale_last_week": 1994,
-      "date": "2026-11-30"
+      "sale_last_week": 2983,
+      "date": "2026-12-01"
     },
     {
       "base_key": "10004_2243",
       "title": "RVRC GP Pants",
-      "sale_last_week": 1945,
-      "date": "2026-11-30"
+      "sale_last_week": 2306,
+      "date": "2026-12-01"
     },
     {
-      "base_key": "10004_2003",
-      "title": "RVRC GP Pants",
-      "sale_last_week": 1845,
-      "date": "2026-11-30"
+      "base_key": "10762_2001",
+      "title": "Hiball Softshell Pants",
+      "sale_last_week": 2212,
+      "date": "2026-12-01"
     },
     {
       "base_key": "10727_2891",
       "title": "Sherpa Hoodie",
-      "sale_last_week": 1820,
-      "date": "2026-11-30"
+      "sale_last_week": 1981,
+      "date": "2026-12-01"
     },
     {
       "base_key": "10004_2001",
       "title": "RVRC GP Pants",
-      "sale_last_week": 1741,
-      "date": "2026-11-30"
+      "sale_last_week": 1839,
+      "date": "2026-12-01"
+    },
+    {
+      "base_key": "10004_2003",
+      "title": "RVRC GP Pants",
+      "sale_last_week": 1792,
+      "date": "2026-12-01"
     },
     {
       "base_key": "11161_4216",
       "title": "Canyon Half-Zip Pile Fleece",
-      "sale_last_week": 1715,
-      "date": "2026-11-30"
-    },
-    {
-      "base_key": "10995_2001",
-      "title": "Port Waterproof Insulated Glove",
-      "sale_last_week": 1671,
-      "date": "2026-11-30"
+      "sale_last_week": 1683,
+      "date": "2026-12-01"
     },
     {
       "base_key": "11161_4232",
       "title": "Canyon Half-Zip Pile Fleece",
-      "sale_last_week": 1649,
-      "date": "2026-11-30"
+      "sale_last_week": 1656,
+      "date": "2026-12-01"
     },
     {
-      "base_key": "10728_2007",
+      "base_key": "10728_2891",
       "title": "Sherpa Hoodie",
-      "sale_last_week": 1452,
-      "date": "2026-11-30"
+      "sale_last_week": 1596,
+      "date": "2026-12-01"
+    },
+    {
+      "base_key": "10728_2288",
+      "title": "Sherpa Hoodie",
+      "sale_last_week": 1525,
+      "date": "2026-12-01"
     }
   ]
 }
