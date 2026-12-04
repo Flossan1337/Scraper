@@ -4255,68 +4255,84 @@
       "sld_x_list_eur": 140751.0,
       "product_colors_total": 2217,
       "product_colors_with_sales": 605
+    },
+    {
+      "date": "2026-12-04",
+      "timestamp": "2026-12-04T01:54:31",
+      "fx_rates": {
+        "SEK": 1.0,
+        "EUR": 11.2225,
+        "GBP": 13.4562,
+        "NOK": 1.0511
+      },
+      "slw_x_sell_eur": 8596800.64,
+      "sld_x_sell_eur": 99109.0,
+      "slw_x_list_eur": 9603640.49,
+      "sld_x_list_eur": 121234.0,
+      "product_colors_total": 2215,
+      "product_colors_with_sales": 602
     }
   ],
   "reference_products": [
     {
       "base_key": "10761_2001",
       "title": "Hiball Softshell Pants",
-      "sale_last_week": 2864,
-      "date": "2026-12-02"
+      "sale_last_week": 2540,
+      "date": "2026-12-04"
     },
     {
       "base_key": "10004_2243",
       "title": "RVRC GP Pants",
-      "sale_last_week": 2338,
-      "date": "2026-12-02"
+      "sale_last_week": 2056,
+      "date": "2026-12-04"
     },
     {
       "base_key": "10762_2001",
       "title": "Hiball Softshell Pants",
-      "sale_last_week": 2040,
-      "date": "2026-12-02"
+      "sale_last_week": 1825,
+      "date": "2026-12-04"
     },
     {
       "base_key": "10004_2001",
       "title": "RVRC GP Pants",
-      "sale_last_week": 1717,
-      "date": "2026-12-02"
-    },
-    {
-      "base_key": "10727_2891",
-      "title": "Sherpa Hoodie",
-      "sale_last_week": 1623,
-      "date": "2026-12-02"
+      "sale_last_week": 1472,
+      "date": "2026-12-04"
     },
     {
       "base_key": "14430_2001",
       "title": "Moss Pile Fleece Jacket",
-      "sale_last_week": 1564,
-      "date": "2026-12-02"
+      "sale_last_week": 1426,
+      "date": "2026-12-04"
+    },
+    {
+      "base_key": "11035_2001",
+      "title": "Nordwand Stretch High-Waist Pants",
+      "sale_last_week": 1400,
+      "date": "2026-12-04"
     },
     {
       "base_key": "11161_4232",
       "title": "Canyon Half-Zip Pile Fleece",
-      "sale_last_week": 1557,
-      "date": "2026-12-02"
-    },
-    {
-      "base_key": "10004_2003",
-      "title": "RVRC GP Pants",
-      "sale_last_week": 1549,
-      "date": "2026-12-02"
-    },
-    {
-      "base_key": "11161_4216",
-      "title": "Canyon Half-Zip Pile Fleece",
-      "sale_last_week": 1517,
-      "date": "2026-12-02"
+      "sale_last_week": 1381,
+      "date": "2026-12-04"
     },
     {
       "base_key": "10728_2288",
       "title": "Sherpa Hoodie",
-      "sale_last_week": 1512,
-      "date": "2026-12-02"
+      "sale_last_week": 1343,
+      "date": "2026-12-04"
+    },
+    {
+      "base_key": "14270_2001",
+      "title": "Sprint Winter Leggings",
+      "sale_last_week": 1343,
+      "date": "2026-12-04"
+    },
+    {
+      "base_key": "10727_2891",
+      "title": "Sherpa Hoodie",
+      "sale_last_week": 1334,
+      "date": "2026-12-04"
     }
   ]
 }
