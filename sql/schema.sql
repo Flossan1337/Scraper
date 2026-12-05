@@ -262,31 +262,6 @@ CREATE TABLE IF NOT EXISTS nelly_daily_summary (
     PRIMARY KEY (snapshot_date)
 );
 
--- nelly_variant_snapshot
--- One row per product-colour per day (primary-market stock, SEK prices),
--- written live going forward from track_nelly_inventory.py. No historical
--- backfill: this granularity was never persisted before migration (only
--- computed transiently each run), and unlike RVRC there's no leftover
--- xlsx sheet to reconstruct even "today's" rows on a skip-branch re-run -
--- so this table starts empty from the day migration landed, and the skip
--- branch can only rebuild the daily summary, not this table.
-CREATE TABLE IF NOT EXISTS nelly_variant_snapshot (
-    snapshot_date     date NOT NULL,
-    site              text NOT NULL,
-    product_key       text NOT NULL,
-    brand             text,
-    title             text,
-    category          text,
-    sell_price_sek    numeric,
-    list_price_sek    numeric,
-    historic_low_sek  numeric,
-    discount_pct      numeric,
-    is_new            boolean,
-    primary_stock     int,
-    listed_count      int,
-    PRIMARY KEY (snapshot_date, site, product_key)
-);
-
 -- ted_tracked_companies
 -- Companies fetch_ted_procurements.py fetches TED notices for. Data instead
 -- of a hardcoded Python list, so adding a company doesn't need a code

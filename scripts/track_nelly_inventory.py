@@ -1100,26 +1100,6 @@ def write_daily_summary_to_db(today: str, summary: dict) -> tuple[Optional[int],
     )
 
 
-def write_variant_snapshot_to_db(today: str, detail_rows: list[dict]) -> tuple[Optional[int], Optional[str]]:
-    """Best-effort: write one row per product-colour to Postgres."""
-    values = [
-        (
-            today, r["site"], r["key"], r.get("brand"), r.get("title"), r.get("category"),
-            r.get("sell_price_sek"), r.get("list_price_sek"), r.get("historic_low_sek"),
-            r.get("discount_pct"), r.get("is_new"), r.get("primary_stock"), r.get("listed_count"),
-        )
-        for r in detail_rows
-    ]
-    return safe_insert(
-        table="nelly_variant_snapshot",
-        columns=["snapshot_date", "site", "product_key", "brand", "title", "category",
-                 "sell_price_sek", "list_price_sek", "historic_low_sek", "discount_pct",
-                 "is_new", "primary_stock", "listed_count"],
-        rows=values,
-        conflict_columns=["snapshot_date", "site", "product_key"],
-    )
-
-
 # ── Main ───────────────────────────────────────────────────────────────────────
 
 def main() -> None:
@@ -1226,10 +1206,6 @@ def main() -> None:
 
     # ── Step 7: Write to Postgres (best-effort) ──────────────────────────────
     db_rows_written, db_error = write_daily_summary_to_db(today, summary)
-    db_rows_written2, db_error2 = write_variant_snapshot_to_db(today, detail_rows)
-    db_error = db_error or db_error2
-    if db_rows_written is not None and db_rows_written2 is not None:
-        db_rows_written += db_rows_written2
     if db_error is not None:
         print(f"Databas: MISSLYCKADES – {db_error}")
     else:
