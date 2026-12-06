@@ -4287,68 +4287,84 @@
       "sld_x_list_eur": 276806.32,
       "product_colors_total": 2234,
       "product_colors_with_sales": 582
+    },
+    {
+      "date": "2026-12-06",
+      "timestamp": "2026-12-06T08:42:11",
+      "fx_rates": {
+        "SEK": 1.0,
+        "EUR": 11.236,
+        "GBP": 13.4703,
+        "NOK": 1.0454
+      },
+      "slw_x_sell_eur": 4707513.95,
+      "sld_x_sell_eur": 244195.0,
+      "slw_x_list_eur": 5431783.61,
+      "sld_x_list_eur": 323977.0,
+      "product_colors_total": 2226,
+      "product_colors_with_sales": 570
     }
   ],
   "reference_products": [
     {
       "base_key": "10761_2001",
       "title": "Hiball Softshell Pants",
-      "sale_last_week": 1691,
-      "date": "2026-12-05"
+      "sale_last_week": 1284,
+      "date": "2026-12-06"
     },
     {
       "base_key": "10004_2243",
       "title": "RVRC GP Pants",
-      "sale_last_week": 1293,
-      "date": "2026-12-05"
+      "sale_last_week": 1038,
+      "date": "2026-12-06"
     },
     {
       "base_key": "10762_2001",
       "title": "Hiball Softshell Pants",
-      "sale_last_week": 1137,
-      "date": "2026-12-05"
-    },
-    {
-      "base_key": "11035_2001",
-      "title": "Nordwand Stretch High-Waist Pants",
-      "sale_last_week": 1054,
-      "date": "2026-12-05"
+      "sale_last_week": 858,
+      "date": "2026-12-06"
     },
     {
       "base_key": "14430_2001",
       "title": "Moss Pile Fleece Jacket",
-      "sale_last_week": 996,
-      "date": "2026-12-05"
+      "sale_last_week": 849,
+      "date": "2026-12-06"
+    },
+    {
+      "base_key": "11035_2001",
+      "title": "Nordwand Stretch High-Waist Pants",
+      "sale_last_week": 848,
+      "date": "2026-12-06"
     },
     {
       "base_key": "10004_2001",
       "title": "RVRC GP Pants",
-      "sale_last_week": 970,
-      "date": "2026-12-05"
-    },
-    {
-      "base_key": "14270_2001",
-      "title": "Sprint Winter Leggings",
-      "sale_last_week": 899,
-      "date": "2026-12-05"
+      "sale_last_week": 800,
+      "date": "2026-12-06"
     },
     {
       "base_key": "10004_2003",
       "title": "RVRC GP Pants",
-      "sale_last_week": 896,
-      "date": "2026-12-05"
+      "sale_last_week": 741,
+      "date": "2026-12-06"
+    },
+    {
+      "base_key": "14270_2001",
+      "title": "Sprint Winter Leggings",
+      "sale_last_week": 715,
+      "date": "2026-12-06"
     },
     {
       "base_key": "10728_2288",
       "title": "Sherpa Hoodie",
-      "sale_last_week": 877,
-      "date": "2026-12-05"
+      "sale_last_week": 705,
+      "date": "2026-12-06"
     },
     {
       "base_key": "14149_2001",
       "title": "Field Outdoor Pants",
-      "sale_last_week": 852,
-      "date": "2026-12-05"
+      "sale_last_week": 682,
+      "date": "2026-12-06"
     }
   ]
 }
