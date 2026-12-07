@@ -4303,68 +4303,84 @@
       "sld_x_list_eur": 323977.0,
       "product_colors_total": 2226,
       "product_colors_with_sales": 570
+    },
+    {
+      "date": "2026-12-07",
+      "timestamp": "2026-12-07T09:37:24",
+      "fx_rates": {
+        "SEK": 1.0,
+        "EUR": 11.236,
+        "GBP": 13.4703,
+        "NOK": 1.0454
+      },
+      "slw_x_sell_eur": 3217452.61,
+      "sld_x_sell_eur": 569850.0,
+      "slw_x_list_eur": 3916465.11,
+      "sld_x_list_eur": 759374.0,
+      "product_colors_total": 2225,
+      "product_colors_with_sales": 541
     }
   ],
   "reference_products": [
     {
+      "base_key": "11035_2001",
+      "title": "Nordwand Stretch High-Waist Pants",
+      "sale_last_week": 636,
+      "date": "2026-12-07"
+    },
+    {
+      "base_key": "11046_2001",
+      "title": "Scenic Insulated Long Parka",
+      "sale_last_week": 619,
+      "date": "2026-12-07"
+    },
+    {
       "base_key": "10761_2001",
       "title": "Hiball Softshell Pants",
-      "sale_last_week": 1284,
-      "date": "2026-12-06"
+      "sale_last_week": 582,
+      "date": "2026-12-07"
     },
     {
       "base_key": "10004_2243",
       "title": "RVRC GP Pants",
-      "sale_last_week": 1038,
-      "date": "2026-12-06"
-    },
-    {
-      "base_key": "10762_2001",
-      "title": "Hiball Softshell Pants",
-      "sale_last_week": 858,
-      "date": "2026-12-06"
+      "sale_last_week": 578,
+      "date": "2026-12-07"
     },
     {
       "base_key": "14430_2001",
       "title": "Moss Pile Fleece Jacket",
-      "sale_last_week": 849,
-      "date": "2026-12-06"
+      "sale_last_week": 540,
+      "date": "2026-12-07"
     },
     {
-      "base_key": "11035_2001",
-      "title": "Nordwand Stretch High-Waist Pants",
-      "sale_last_week": 848,
-      "date": "2026-12-06"
-    },
-    {
-      "base_key": "10004_2001",
-      "title": "RVRC GP Pants",
-      "sale_last_week": 800,
-      "date": "2026-12-06"
-    },
-    {
-      "base_key": "10004_2003",
-      "title": "RVRC GP Pants",
-      "sale_last_week": 741,
-      "date": "2026-12-06"
-    },
-    {
-      "base_key": "14270_2001",
-      "title": "Sprint Winter Leggings",
-      "sale_last_week": 715,
-      "date": "2026-12-06"
-    },
-    {
-      "base_key": "10728_2288",
-      "title": "Sherpa Hoodie",
-      "sale_last_week": 705,
-      "date": "2026-12-06"
+      "base_key": "10761_2891",
+      "title": "Hiball Softshell Pants",
+      "sale_last_week": 480,
+      "date": "2026-12-07"
     },
     {
       "base_key": "14149_2001",
       "title": "Field Outdoor Pants",
-      "sale_last_week": 682,
-      "date": "2026-12-06"
+      "sale_last_week": 462,
+      "date": "2026-12-07"
+    },
+    {
+      "base_key": "11031_2001",
+      "title": "Nordwand Pants",
+      "sale_last_week": 441,
+      "date": "2026-12-07"
+    },
+    {
+      "base_key": "10004_2001",
+      "title": "RVRC GP Pants",
+      "sale_last_week": 415,
+      "date": "2026-12-07"
+    },
+    {
+      "base_key": "10762_2001",
+      "title": "Hiball Softshell Pants",
+      "sale_last_week": 412,
+      "date": "2026-12-07"
     }
   ]
 }
