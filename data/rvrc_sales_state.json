@@ -4319,68 +4319,84 @@
       "sld_x_list_eur": 759374.0,
       "product_colors_total": 2225,
       "product_colors_with_sales": 541
+    },
+    {
+      "date": "2026-12-08",
+      "timestamp": "2026-12-08T11:46:44",
+      "fx_rates": {
+        "SEK": 1.0,
+        "EUR": 11.214,
+        "GBP": 13.4027,
+        "NOK": 1.0437
+      },
+      "slw_x_sell_eur": 2465968.5,
+      "sld_x_sell_eur": 361802.88,
+      "slw_x_list_eur": 3183387.85,
+      "sld_x_list_eur": 475694.12,
+      "product_colors_total": 2164,
+      "product_colors_with_sales": 470
     }
   ],
   "reference_products": [
     {
-      "base_key": "11035_2001",
-      "title": "Nordwand Stretch High-Waist Pants",
-      "sale_last_week": 636,
-      "date": "2026-12-07"
-    },
-    {
       "base_key": "11046_2001",
       "title": "Scenic Insulated Long Parka",
-      "sale_last_week": 619,
-      "date": "2026-12-07"
+      "sale_last_week": 736,
+      "date": "2026-12-08"
     },
     {
-      "base_key": "10761_2001",
-      "title": "Hiball Softshell Pants",
-      "sale_last_week": 582,
-      "date": "2026-12-07"
-    },
-    {
-      "base_key": "10004_2243",
-      "title": "RVRC GP Pants",
-      "sale_last_week": 578,
-      "date": "2026-12-07"
-    },
-    {
-      "base_key": "14430_2001",
-      "title": "Moss Pile Fleece Jacket",
-      "sale_last_week": 540,
-      "date": "2026-12-07"
+      "base_key": "11035_2001",
+      "title": "Nordwand Stretch High-Waist Pants",
+      "sale_last_week": 515,
+      "date": "2026-12-08"
     },
     {
       "base_key": "10761_2891",
       "title": "Hiball Softshell Pants",
-      "sale_last_week": 480,
-      "date": "2026-12-07"
+      "sale_last_week": 444,
+      "date": "2026-12-08"
+    },
+    {
+      "base_key": "14377_2001",
+      "title": "Nordwand Stretch Pants",
+      "sale_last_week": 429,
+      "date": "2026-12-08"
+    },
+    {
+      "base_key": "11046_2189",
+      "title": "Scenic Insulated Long Parka",
+      "sale_last_week": 396,
+      "date": "2026-12-08"
+    },
+    {
+      "base_key": "14430_2001",
+      "title": "Moss Pile Fleece Jacket",
+      "sale_last_week": 368,
+      "date": "2026-12-08"
     },
     {
       "base_key": "14149_2001",
       "title": "Field Outdoor Pants",
-      "sale_last_week": 462,
-      "date": "2026-12-07"
+      "sale_last_week": 364,
+      "date": "2026-12-08"
+    },
+    {
+      "base_key": "14373_2001",
+      "title": "Route Merino Neck Gaiter",
+      "sale_last_week": 342,
+      "date": "2026-12-08"
     },
     {
       "base_key": "11031_2001",
       "title": "Nordwand Pants",
-      "sale_last_week": 441,
-      "date": "2026-12-07"
+      "sale_last_week": 334,
+      "date": "2026-12-08"
     },
     {
-      "base_key": "10004_2001",
-      "title": "RVRC GP Pants",
-      "sale_last_week": 415,
-      "date": "2026-12-07"
-    },
-    {
-      "base_key": "10762_2001",
-      "title": "Hiball Softshell Pants",
-      "sale_last_week": 412,
-      "date": "2026-12-07"
+      "base_key": "14134_2001",
+      "title": "Scenic Insulated Parka",
+      "sale_last_week": 305,
+      "date": "2026-12-08"
     }
   ]
 }
