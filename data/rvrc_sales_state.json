@@ -4351,68 +4351,84 @@
       "sld_x_list_eur": 492602.46,
       "product_colors_total": 2162,
       "product_colors_with_sales": 473
+    },
+    {
+      "date": "2026-12-10",
+      "timestamp": "2026-12-10T15:12:50",
+      "fx_rates": {
+        "SEK": 1.0,
+        "EUR": 11.2745,
+        "GBP": 13.5157,
+        "NOK": 1.0588
+      },
+      "slw_x_sell_eur": 2982039.32,
+      "sld_x_sell_eur": 345506.0,
+      "slw_x_list_eur": 3842186.22,
+      "sld_x_list_eur": 454647.0,
+      "product_colors_total": 2121,
+      "product_colors_with_sales": 478
     }
   ],
   "reference_products": [
     {
       "base_key": "11046_2001",
       "title": "Scenic Insulated Long Parka",
-      "sale_last_week": 817,
-      "date": "2026-12-09"
+      "sale_last_week": 916,
+      "date": "2026-12-10"
     },
     {
       "base_key": "14377_2001",
       "title": "Nordwand Stretch Pants",
-      "sale_last_week": 516,
-      "date": "2026-12-09"
+      "sale_last_week": 573,
+      "date": "2026-12-10"
     },
     {
       "base_key": "11035_2001",
       "title": "Nordwand Stretch High-Waist Pants",
-      "sale_last_week": 503,
-      "date": "2026-12-09"
+      "sale_last_week": 554,
+      "date": "2026-12-10"
     },
     {
       "base_key": "11046_2189",
       "title": "Scenic Insulated Long Parka",
-      "sale_last_week": 462,
-      "date": "2026-12-09"
+      "sale_last_week": 517,
+      "date": "2026-12-10"
     },
     {
       "base_key": "10761_2891",
       "title": "Hiball Softshell Pants",
-      "sale_last_week": 435,
-      "date": "2026-12-09"
+      "sale_last_week": 452,
+      "date": "2026-12-10"
     },
     {
       "base_key": "14430_2001",
       "title": "Moss Pile Fleece Jacket",
-      "sale_last_week": 374,
-      "date": "2026-12-09"
-    },
-    {
-      "base_key": "14373_2001",
-      "title": "Route Merino Neck Gaiter",
-      "sale_last_week": 374,
-      "date": "2026-12-09"
-    },
-    {
-      "base_key": "11031_2001",
-      "title": "Nordwand Pants",
-      "sale_last_week": 358,
-      "date": "2026-12-09"
+      "sale_last_week": 406,
+      "date": "2026-12-10"
     },
     {
       "base_key": "11046_2017",
       "title": "Scenic Insulated Long Parka",
-      "sale_last_week": 353,
-      "date": "2026-12-09"
+      "sale_last_week": 391,
+      "date": "2026-12-10"
     },
     {
-      "base_key": "14134_2001",
-      "title": "Scenic Insulated Parka",
-      "sale_last_week": 330,
-      "date": "2026-12-09"
+      "base_key": "14373_2001",
+      "title": "Route Merino Neck Gaiter",
+      "sale_last_week": 390,
+      "date": "2026-12-10"
+    },
+    {
+      "base_key": "11031_2001",
+      "title": "Nordwand Pants",
+      "sale_last_week": 371,
+      "date": "2026-12-10"
+    },
+    {
+      "base_key": "14425_2001",
+      "title": "Evolution Hybrid Fleece Jacket",
+      "sale_last_week": 364,
+      "date": "2026-12-10"
     }
   ]
 }
